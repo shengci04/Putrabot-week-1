@@ -13,16 +13,17 @@ find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(std_msgs REQUIRED)
 
-add_executable(my_node src/my_node.cpp)
-ament_target_dependencies(my_node "rclcpp")
+add_executable(my_cpp_node src/my_cpp_node.cpp)
+ament_target_dependencies(my_cpp_node "rclcpp")
 
 install(TARGETS
- my_node
+ my_cpp_node
 DESTINATION lib/${PROJECT_NAME})
 
 install(PROGRAMS
-  scripts/my_node.py
+  scripts/my_py_node.py
   DESTINATION lib/${PROJECT_NAME}
+  RENAME my_py_node
 )
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
