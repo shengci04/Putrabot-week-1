@@ -1,7 +1,0 @@
-
-/build/
-/install/
-/log/
-/src/wpr_simulation2/
-__pycache__/
-*.pyc
